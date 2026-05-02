@@ -1,0 +1,255 @@
+<!-- Guarda este archivo con el nombre: index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instituto Futuro Profesional</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: #f7f5ff;
+      color:#333;
+      overflow-x:hidden;
+    }
+
+    header{
+      background: linear-gradient(90deg, #4b2c91, #2563eb);
+      color:white;
+      padding:20px 50px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+      position:relative;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    nav h1{
+      font-size:28px;
+    }
+
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:20px;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:white;
+      font-weight:bold;
+    }
+
+    .cat{
+      position:absolute;
+      font-size:40px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .cat1{ top:10px; right:40px; }
+    .cat2{ bottom:10px; left:40px; }
+    .cat3{ top:200px; left:20px; position:fixed; }
+    .cat4{ top:300px; right:20px; position:fixed; }
+
+    @keyframes float{
+      0%,100%{ transform: translateY(0px); }
+      50%{ transform: translateY(-10px); }
+    }
+
+    .hero{
+      text-align:center;
+      padding:70px 20px;
+      background: linear-gradient(180deg, #ede9fe, #dbeafe);
+      position:relative;
+    }
+
+    .hero img{
+      width:60%;
+      max-width:650px;
+      border-radius:18px;
+      margin-bottom:25px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.25);
+    }
+
+    .hero h2{
+      font-size:40px;
+      margin-bottom:15px;
+      color:#4b2c91;
+    }
+
+    .hero p{
+      font-size:18px;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      background: linear-gradient(90deg, #6d28d9, #2563eb);
+      color:white;
+      padding:12px 25px;
+      border:none;
+      border-radius:10px;
+      cursor:pointer;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    section{
+      padding:60px 50px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      border-radius:18px;
+      box-shadow:0 4px 15px rgba(0,0,0,0.1);
+      text-align:center;
+      border-top:6px solid #6d28d9;
+      position:relative;
+    }
+
+    .card::after{
+      content:"🐾";
+      position:absolute;
+      bottom:10px;
+      right:15px;
+      font-size:22px;
+    }
+
+    .card h3{
+      color:#2563eb;
+      margin-bottom:10px;
+    }
+
+    .about{
+      background: linear-gradient(135deg, #ddd6fe, #bfdbfe);
+      border-radius:18px;
+      padding:30px;
+      position:relative;
+    }
+
+    .about::before{
+      content:"🐱";
+      position:absolute;
+      top:-15px;
+      right:20px;
+      font-size:35px;
+    }
+
+    footer{
+      background: linear-gradient(90deg, #4b2c91, #2563eb);
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    input, textarea{
+      width:100%;
+      padding:12px;
+      margin-top:10px;
+      margin-bottom:15px;
+      border:1px solid #c4b5fd;
+      border-radius:10px;
+    }
+
+    button{
+      background: linear-gradient(90deg, #6d28d9, #2563eb);
+      color:white;
+      border:none;
+      padding:12px 20px;
+      border-radius:10px;
+      cursor:pointer;
+      font-weight:bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cat cat1">🐱</div>
+  <div class="cat cat2">🐾</div>
+  <div class="cat cat3">🐈</div>
+  <div class="cat cat4">😺</div>
+
+  <header>
+    <nav>
+      <h1>Futuro Profesional</h1>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#programas">Programas</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <img src="cec1ab_f5ff1b965ba74a95ac9dd6d6ed394428~mv2.avif" alt="Institución educativa">
+    <h2>Construye tu futuro con educación de calidad</h2>
+    <p>Formamos líderes con carreras técnicas laborales para el éxito profesional.</p>
+    <a href="#programas" class="btn">Ver Programas</a>
+  </section>
+
+  <section id="programas">
+    <h2 style="text-align:center; margin-bottom:30px; color:#4b2c91;">Nuestros Programas</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Administración</h3>
+        <p>Desarrolla habilidades de liderazgo y gestión empresarial.</p>
+      </div>
+      <div class="card">
+        <h3>Sistemas</h3>
+        <p>Aprende soporte técnico, redes y mantenimiento informático.</p>
+      </div>
+      <div class="card">
+        <h3>Contabilidad</h3>
+        <p>Especialízate en finanzas y gestión contable.</p>
+      </div>
+      <div class="card">
+        <h3>Recursos Humanos</h3>
+        <p>Forma parte del talento organizacional moderno.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros">
+    <div class="about">
+      <h2>¿Quiénes Somos?</h2>
+      <p>
+        Somos una institución educativa enfocada en brindar formación técnica
+        laboral con programas innovadores y accesibles para jóvenes y adultos.
+        Nuestro objetivo es impulsar el desarrollo profesional y generar oportunidades.
+      </p>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2 style="text-align:center; margin-bottom:20px; color:#4b2c91;">Contáctanos</h2>
+    <form>
+      <input type="text" placeholder="Tu nombre">
+      <input type="email" placeholder="Tu correo">
+      <textarea rows="5" placeholder="Escribe tu mensaje"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Futuro Profesional - Todos los derechos reservados 🐾</p>
+  </footer>
+
+</body>
+</html>
